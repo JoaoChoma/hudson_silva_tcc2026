@@ -1,5 +1,14 @@
 # hudson_silva_tcc2026
 
+Overleaf
+
+https://www.overleaf.com/5598453221wjjtqmjyyhdk#afb555
+
+Trello 
+
+ https://trello.com/invite/b/6a2f0ef507e0a7b158fe876f/ATTIe3f5bbfced508710c27c2f6db27e87907DCFEC62/desenvolvimento-da-api
+
+ ---
 
 # Cronograma de Execução do TCC
 
